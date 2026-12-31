@@ -13,6 +13,7 @@ The goal is to see whether their stocks react differently from what their relati
 ##Results:
 I found no statistically significant evidence that FAANG stocks moved more than usual, relative to the market, on Fed rate-change days.
 This doesn't rule out an effect, since expected decisions may already be priced in.
+![Average beta-adjusted moves](fed_chart.png)
 
 ##Limits:
 This includes only days when rates changed, not meetings where the Fed held them steady.
