@@ -33,9 +33,10 @@ I found no statistically significant evidence that FAANG stocks moved more than 
 
 ### How to run
 1. Download FAANG.csv from the dataset source above.
-2. pip install yfinance pandas scipy numpy matplotlib
+2. pip install -r requirements.txt
 3. python download.py
 4. python fed_faang.py
+
 
 ## Dashboard
 ![Power BI dashboard](dashboard.png)
