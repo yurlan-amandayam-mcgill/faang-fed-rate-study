@@ -26,3 +26,6 @@ It uses a single beta per stock for the whole period.
 2. pip install yfinance pandas scipy numpy matplotlib
 3. python download.py
 4. python fed_faang.py
+
+## Dashboard
+![Power BI dashboard](dashboard.png)
