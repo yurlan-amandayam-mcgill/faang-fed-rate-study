@@ -4,12 +4,11 @@ Fed dates: federalreserve.gov/monetarypolicy/openmarket.htm (rate changes only).
 import pandas as pd
 from scipy import stats
 import numpy as np
-import sys
 import matplotlib.pyplot as plt
 
 
 
-FAANG_FILE = "FAANG.csv"  # Replace with your FAANG CSV file path 
+FAANG_FILE = "FAANG.csv"   
 SP500_FILE = "SP500.csv"
 
 HIKES = """2005-02-02 2005-03-22 2005-05-03 2005-06-30 2005-08-09 2005-09-20 2005-11-01 2005-12-13
@@ -26,7 +25,7 @@ def announcement(d):
     return d - pd.Timedelta(days=1) if d.year >= 2015 else d
 
 
-# Load files using the defined file path variables
+
 stocks = pd.read_csv(FAANG_FILE, parse_dates=["Date"])
 prices = stocks.pivot(index="Date", columns="Ticker", values="Adj Close")
 sp = pd.read_csv(SP500_FILE, parse_dates=["Date"]).set_index("Date")["Adj Close"]
@@ -46,7 +45,7 @@ kind = pd.Series(events).reindex(ret.index).fillna("other")
 print(f"Sample: {ret.index.min():%Y-%m-%d} to {ret.index.max():%Y-%m-%d}")
 print(kind.value_counts().to_string())
 
-# Market-adjusted return: stock return minus S&P 500 return (market-adjusted return)
+# Market-adjusted return: stock return minus S&P 500 return 
 abn = ret.drop(columns="SP500").sub(ret["SP500"], axis=0)
 event = kind != "other"
 rows = []
