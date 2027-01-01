@@ -16,10 +16,10 @@ This doesn't rule out an effect, since expected decisions may already be priced 
 ![Average beta-adjusted moves](fed_chart.png)
 
 ### Limits:
-This includes only days when rates changed, not meetings where the Fed held them steady.
-It doesn't separate surprise decisions from expected ones.
-Five successful companies don't represent the whole tech sector.
-It uses a single beta per stock for the whole period.
+- This includes only days when rates changed, not meetings where the Fed held them steady.
+- It doesn't separate surprise decisions from expected ones.
+- Five successful companies don't represent the whole tech sector.
+- It uses a single beta per stock for the whole period.
 
 ### How to run
 1. Download FAANG.csv from the dataset source above.
