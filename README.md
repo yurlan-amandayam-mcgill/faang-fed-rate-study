@@ -11,7 +11,6 @@ The goal is to see whether their stocks react differently from what their relati
 - Test: a Mann-Whitney test compares the size of the prediction errors on rate-change days and other days, at a 5% significance level.
 
 ### Results:
-### Results
 I found no statistically significant evidence that FAANG stocks moved more than usual, relative to the market, on Fed rate-change days. This doesn't rule out an effect, since expected decisions may already be priced in.
 
 | Stock | Events | Beta | Rate-change days | Other days | p-value |
